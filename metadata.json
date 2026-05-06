@@ -1,0 +1,6 @@
+{
+  "name": "AlphaTrade AI",
+  "description": "An autonomous trading algorithm powered by Gemini 1.5 Pro, featuring real-time Alpaca market analysis and predictive ML insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
